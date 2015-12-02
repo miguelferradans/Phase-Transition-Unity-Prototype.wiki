@@ -52,34 +52,34 @@ Also I've made some variables:
 5  The buttons of the start scene have a new script:
          -LoadLevel.cs
  
-6  New forldes have been added with the new content:
-         Prefabs:
-           Dinamic Elements:
-               -Platforme
-                 -Doorkey
-                 -DoorLever
-             Interact Elements:
-                 -Key
-                -LeverForDoors
-                 -LeverForPlatfomrs
-             Managers:
-                -GameManager
-             Player:
-                 -Canvas
-                -Player
-        Scripts:
-            ButtonsScript:
-                -LoadLevel
-            GameManagers:
-                 -InformationLevel
-                -RestartLevel
-             Interactuable Elements:
-                 -GoNextLevel
-               -MovingPlatform
-                -OpenDoor
-             Player:
-                 -Energy
-               -Interactuar
-                -PlayerMovement
-               -TransformState
+6  New folders have been added with the new content:
+         * Prefabs:
+*            Dinamic Elements:
+*                -Platforme
+*                  -Doorkey
+*                  -DoorLever
+*              Interact Elements:
+*                  -Key
+*                 -LeverForDoors
+*                  -LeverForPlatfomrs
+*              Managers:
+*                 -GameManager
+*              Player:
+*                  -Canvas
+*                 -Player
+*         Scripts:
+*             ButtonsScript:
+*                 -LoadLevel
+*             GameManagers:
+*                  -InformationLevel
+*                 -RestartLevel
+*              Interactuable Elements:
+*                  -GoNextLevel
+*                -MovingPlatform
+*                 -OpenDoor
+*              Player:
+*                  -Energy
+*                -Interactuar
+*                -PlayerMovement
+*                -TransformState
 
